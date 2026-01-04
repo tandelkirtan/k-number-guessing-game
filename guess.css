@@ -1,0 +1,221 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Lato:wght@400;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Lato', sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background-color: #0f172a; /* Dark Royal Navy */
+    background-image: radial-gradient(circle at 50% 0%, #1e293b 0%, #0f172a 75%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    color: #e2e8f0;
+}
+
+h1 {
+    font-family: 'Cinzel', serif; /* Royal font for title */
+    background: transparent;
+    color: #ffd700; /* Gold */
+    padding: 10px 0;
+    font-size: 2.2rem; /* Reduced size */
+    text-align: center;
+    margin-bottom: 20px;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.5);
+    border-bottom: 2px solid #ffd700;
+    width: auto;
+    letter-spacing: 2px;
+}
+
+/* Container for sections */
+.out {
+    width: 100%;
+    max-width: 500px; /* Reduced width */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+/* Common Card Style */
+.display1, .display2, .display3, .display4 {
+    width: 100%;
+    padding: 10px 15px; /* Reduced padding */
+    border-radius: 8px; /* Less rounded */
+    font-size: 1rem; /* Reduced font size */
+    font-weight: 600;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+    border: 1px solid rgba(255, 215, 0, 0.1); /* Subtle gold border */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 50px; /* Reduced height */
+    background: rgba(30, 41, 59, 0.7); /* Dark semi-transparent */
+    backdrop-filter: blur(5px);
+}
+
+.display2 { /* Remaining Chance */
+    color: #94a3b8;
+}
+.display2 p {
+    color: #f87171; /* Muted Red for urgency */
+}
+
+.display3 { /* High/Low Message */
+    font-size: 1.2rem;
+    color: #ffd700; /* Gold text */
+    background: rgba(30, 41, 59, 0.9);
+    border: 1px solid rgba(255, 215, 0, 0.3);
+}
+
+.display1 { /* Previous Guesses */
+    color: #cbd5e1;
+}
+
+.display4 { /* New Game Button */
+    background: #ffd700; /* Gold background */
+    color: #0f172a; /* Dark text */
+    cursor: pointer;
+    margin-top: 10px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border: none;
+    transition: all 0.3s ease;
+}
+
+a{
+    text-decoration: none;
+    color: rgb(0, 145, 255);
+}
+
+a:hover {
+    color: #0059ff;
+}
+.display4:hover {
+    background: #e6c200;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(255, 215, 0, 0.3);
+}
+
+.form-div {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin: 15px 0;
+}
+
+.form {
+    background: #1e293b; /* Slate 800 */
+    padding: 25px; /* Reduced padding */
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+    border: 1px solid #334155;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    width: 100%;
+    max-width: 400px; /* Reduced width */
+}
+
+h2 {
+    font-family: 'Cinzel', serif;
+    font-size: 1.4rem; /* Reduced size */
+    text-align: center;
+    color: #e2e8f0;
+    margin-bottom: 5px;
+    letter-spacing: 1px;
+}
+
+input {
+    border: 1px solid #475569;
+    outline: none;
+    border-radius: 6px; /* Slightly rounded */
+    padding: 10px 15px;
+    font-size: 1.1rem;
+    width: 100%;
+    background: #0f172a;
+    color: white;
+    transition: all 0.3s ease;
+}
+
+input:focus {
+    border-color: #ffd700;
+    box-shadow: 0 0 0 2px rgba(255, 215, 0, 0.2);
+}
+
+/* Hide spin buttons for number input */
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+input[type=number] {
+  -moz-appearance: textfield;
+}
+
+.num {
+    text-align: center;
+    font-size: 1.5rem; /* Reduced from 2rem */
+    font-weight: bold;
+    max-width: 150px;
+    color: #ffd700;
+}
+
+.sub {
+    background: linear-gradient(to bottom, #334155, #1e293b);
+    color: #e2e8f0;
+    font-weight: 600;
+    text-transform: uppercase;
+    cursor: pointer;
+    border: 1px solid #475569;
+    letter-spacing: 1px;
+    font-size: 1rem;
+}
+
+.sub:hover {
+    background: #475569;
+    border-color: #ffd700;
+    color: #ffd700;
+}
+
+.sub:active {
+    transform: scale(0.98);
+}
+
+.hide {
+    display: none !important;
+}
+
+.show {
+    display: flex !important;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 600px) {
+    h1 {
+        font-size: 1.8rem;
+    }
+
+    .form {
+        padding: 20px;
+        width: 95%;
+    }
+
+    .display1, .display2, .display3, .display4 {
+        width: 95%;
+    }
+    
+    .num {
+        font-size: 1.3rem;
+    }
+}

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Number Guessing Game</title>
+    <link rel="stylesheet" href="guess.css">
+</head>
+
+<body>
+    <h1>Number Guessing Game</h1>
+    <div class="out">
+        <div class="display2" id="rem">
+            <p id="rem">Remaining Chance:- 10</p>
+        </div>
+    </div>
+    <div class="form-div">
+        <form class="form" id="form">
+            <h2>Guess The Number</h2>
+            <input id="num" class="num" type="number" min="0" max="100">
+            <input id="submit" class="sub" type="submit" value="Submit Your Guess">
+        </form>
+    </div>
+    <div class="out">
+        <div class="display3" id="rem">
+            <p id="high-low">Hello KIRTAN</p>
+        </div>
+        <div class="display1" id="pre">
+            <p id="pre">Your Previous Guesses:- </p>
+        </div>
+        <div class="display4 hide" id="new">
+            <p>Start New Game</p>
+        </div>
+    </div>
+
+     <p>
+    Powered by
+    <a href="https://kirtandel.vercel.app/" target="_blank">kirtandel</a>
+  </p>
+
+    <script src="guess.js"></script>
+</body>
+
+</html>
